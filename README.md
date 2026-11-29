@@ -5,7 +5,7 @@
 ## 🤠 About Me  
 - 🎓 Final Year CSE (Cyber Security) student at SRM University KTR  
 - 🌱 Currently deepening my understanding of Ethical Hacking and Pentesting
-- 📃 **Check out my [Resume](https://drive.google.com/file/d/1f_5_MyqhnQqmO9ulVIMbavE38b89xLgv/view?usp=sharing)!**
+- 📃 **Check out my [Resume](https://drive.google.com/file/d/14laCAkJGKOfUAYdBFAnV3NiRkbmxcwul/view?usp=sharing)!**
 
 ---
 
